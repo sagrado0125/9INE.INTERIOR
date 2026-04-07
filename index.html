@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>9INE INTERIOR | 内装仕上げ業者</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.7;
+      color: #111;
+      background: #fff;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e5e5e5;
+      z-index: 1000;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .logo-sub {
+      font-size: 12px;
+      letter-spacing: 0.25em;
+      color: #777;
+      text-transform: uppercase;
+    }
+
+    .logo-main {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .hero {
+      padding: 100px 0 80px;
+    }
+
+    .hero-sub {
+      font-size: 13px;
+      letter-spacing: 0.25em;
+      color: #777;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.25;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .btn-dark {
+      background: #111;
+      color: #fff;
+    }
+
+    .btn-light {
+      border: 1px solid #ccc;
+      background: #fff;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .bg-light {
+      background: #f7f7f7;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 32px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    }
+
+    .card.border {
+      box-shadow: none;
+      border: 1px solid #e5e5e5;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+    }
+
+    .small {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .company-box {
+      background: #fff;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    }
+
+    .company-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 0;
+      border-bottom: 1px solid #ececec;
+      font-size: 15px;
+    }
+
+    .company-row:last-child {
+      border-bottom: none;
+    }
+
+    .company-label {
+      color: #777;
+      min-width: 140px;
+    }
+
+    .reasons {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .reason-number {
+      font-size: 12px;
+      color: #777;
+      letter-spacing: 0.2em;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #111;
+      color: #fff;
+      text-align: center;
+    }
+
+    .contact p {
+      color: #d1d1d1;
+      margin-bottom: 10px;
+    }
+
+    .contact-info {
+      margin-top: 20px;
+      font-size: 16px;
+      line-height: 2;
+    }
+
+    footer {
+      padding: 24px 0;
+      text-align: center;
+      font-size: 13px;
+      color: #777;
+      border-top: 1px solid #e5e5e5;
+    }
+
+    @media (max-width: 900px) {
+      .grid-3,
+      .reasons {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .company-row {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div>
+        <div class="logo-sub">Interior Finishing</div>
+        <div class="logo-main">9INE INTERIOR</div>
+      </div>
+      <nav>
+        <a href="#about">会社概要</a>
+        <a href="#services">サービス</a>
+        <a href="#works">施工実績</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-sub">Interior Finishing Company</div>
+        <h1>空間の質を高める、<br>確かな内装仕上げ。</h1>
+        <p>
+          9INE INTERIORは、内装仕上げ工事を専門とする施工会社です。見た目の美しさだけでなく、
+          耐久性・使いやすさまで考えた施工で、長く価値のある空間づくりを提供します。
+        </p>
+        <div class="buttons">
+          <a class="btn btn-dark" href="#contact">お問い合わせ</a>
+          <a class="btn btn-light" href="#works">施工事例を見る</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-light">
+      <div class="container">
+        <h2 class="section-title">サービス内容</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>内装仕上げ工事</h3>
+            <p>住宅・店舗・オフィスの内装仕上げを高品質に施工。クロス・床・天井など細部まで丁寧に仕上げます。</p>
+          </div>
+          <div class="card">
+            <h3>リフォーム・改装</h3>
+            <p>部分的な改装からフルリフォームまで対応。空間の価値を高める施工を行います。</p>
+          </div>
+          <div class="card">
+            <h3>原状回復工事</h3>
+            <p>退去後の原状回復や修繕も迅速対応。コストと品質のバランスを重視します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works">
+      <div class="container">
+        <h2 class="section-title">施工実績</h2>
+        <div class="grid-3">
+          <div class="card border">
+            <div class="small">戸建・マンション</div>
+            <h3>住宅内装</h3>
+            <p>居住空間の快適性を高める丁寧な仕上げ。</p>
+          </div>
+          <div class="card border">
+            <div class="small">飲食・物販</div>
+            <h3>店舗内装</h3>
+            <p>デザイン性と機能性を両立した空間づくり。</p>
+          </div>
+          <div class="card border">
+            <div class="small">法人向け</div>
+            <h3>オフィス施工</h3>
+            <p>働きやすさと印象を重視した内装施工。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-light">
+      <div class="container">
+        <h2 class="section-title">会社概要</h2>
+        <div class="company-box">
+          <div class="company-row">
+            <div class="company-label">会社名</div>
+            <div>9INE INTERIOR</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">代表者</div>
+            <div>渡邊 郁海</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">所在地</div>
+            <div>東京都中央区</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">設立</div>
+            <div>2023年</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">事業内容</div>
+            <div>内装仕上げ工事一式</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">建設業許可</div>
+            <div>なし</div>
+          </div>
+          <div class="company-row">
+            <div class="company-label">対応エリア</div>
+            <div>全国・海外対応</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">選ばれる理由</h2>
+        <div class="reasons">
+          <div class="card">
+            <div class="reason-number">01</div>
+            <h3>丁寧な仕上がり</h3>
+            <p>細部まで妥協しない施工で、見た目の美しさと品質を両立します。</p>
+          </div>
+          <div class="card">
+            <div class="reason-number">02</div>
+            <h3>柔軟な対応力</h3>
+            <p>住宅・店舗・オフィスまで幅広く対応し、全国・海外案件にも柔軟に対応します。</p>
+          </div>
+          <div class="card">
+            <div class="reason-number">03</div>
+            <h3>迅速なご相談対応</h3>
+            <p>見積もりや工事相談にもスピーディーに対応し、安心して依頼できる体制を整えています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">お問い合わせ</h2>
+        <p>内装工事のご相談・お見積もりはお気軽にお問い合わせください。</p>
+        <div class="contact-info">
+          <div>電話：080-6663-8610</div>
+          <div>メール：9ine.interior9@gmail.com</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 9INE INTERIOR All Rights Reserved.</div>
+  </footer>
+</body>
+</html>
